@@ -1,0 +1,297 @@
+[
+  {
+    "category":"Admissions",
+    "question":"What courses are available?",
+    "answer":"Greenfield Institute of Technology offers B.Tech in Computer Science and Engineering (CSE), Artificial Intelligence and Data Science (AI&DS), Electronics and Communication (ECE), Electrical and Electronics (EEE), Mechanical and Civil Engineering; BBA; and postgraduate programs M.Tech (CSE and VLSI), MBA and MCA."
+  },
+  {
+    "category":"Admissions",
+    "question":"What is the admission process?",
+    "answer":"Students must qualify through an entrance examination (JEE Main or GIT-CET for B.Tech), submit the online application on the admissions portal, attend counselling, complete document verification and pay the admission fee to confirm the seat."
+  },
+  {
+    "category":"Admissions",
+    "question":"What is the admission eligibility for B.Tech Computer Science?",
+    "answer":"Candidates must have passed 10+2 with Physics, Chemistry and Mathematics with a minimum of 60% aggregate (55% for reserved categories) and hold a valid JEE Main or GIT-CET score."
+  },
+  {
+    "category":"Admissions",
+    "question":"What is the eligibility for the MBA program?",
+    "answer":"Candidates need a bachelor's degree in any discipline with at least 50% marks and a valid CAT, MAT or GIT-MAT score. Shortlisted candidates take part in a group discussion and a personal interview."
+  },
+  {
+    "category":"Admissions",
+    "question":"What is the eligibility for the MCA program?",
+    "answer":"Candidates need a bachelor's degree (BCA, B.Sc, B.Com or BA) with Mathematics at 10+2 or graduation level, a minimum of 50% marks, and a valid NIMCET or GIT-PGCET score."
+  },
+  {
+    "category":"Admissions",
+    "question":"What is the eligibility for the M.Tech program?",
+    "answer":"Candidates need a B.E. or B.Tech degree in a relevant discipline with at least 55% marks and a valid GATE or GIT-PGCET score."
+  },
+  {
+    "category":"Admissions",
+    "question":"When do applications open and close?",
+    "answer":"Applications open on 1 February and close on 30 May every year. Late applications are accepted until 15 June with a late fee of Rs. 500."
+  },
+  {
+    "category":"Admissions",
+    "question":"What documents are required for admission?",
+    "answer":"Candidates must submit 10th and 12th mark sheets, a transfer certificate, the entrance exam scorecard, an identity proof, six passport-size photographs, and a caste or income certificate if applying under a reserved category."
+  },
+  {
+    "category":"Admissions",
+    "question":"What is the application fee?",
+    "answer":"The application fee is Rs. 1,000 for undergraduate programs and Rs. 1,500 for postgraduate programs. It is paid online and is non-refundable."
+  },
+  {
+    "category":"Admissions",
+    "question":"Is lateral entry admission available?",
+    "answer":"Yes, diploma holders with at least 60% marks and a valid state LEET score can join the second year of B.Tech through lateral entry."
+  },
+  {
+    "category":"Admissions",
+    "question":"Is there a management quota?",
+    "answer":"Yes, 15% of B.Tech seats are filled under the management quota. These seats are allotted on merit based on 12th standard marks."
+  },
+  {
+    "category":"Fees",
+    "question":"What is the B.Tech tuition fee?",
+    "answer":"The B.Tech tuition fee is Rs. 1,20,000 per year."
+  },
+  {
+    "category":"Fees",
+    "question":"What is the MBA fee?",
+    "answer":"The MBA tuition fee is Rs. 1,50,000 per year, which is Rs. 3,00,000 for the full two-year program."
+  },
+  {
+    "category":"Fees",
+    "question":"What is the MCA fee?",
+    "answer":"The MCA tuition fee is Rs. 90,000 per year."
+  },
+  {
+    "category":"Fees",
+    "question":"What is the M.Tech fee?",
+    "answer":"The M.Tech tuition fee is Rs. 80,000 per year."
+  },
+  {
+    "category":"Fees",
+    "question":"Can fees be paid in installments?",
+    "answer":"Yes. Tuition fees can be paid in two installments per year: 60% at the time of admission and the remaining 40% before the start of the second semester."
+  },
+  {
+    "category":"Fees",
+    "question":"What is the fee refund policy?",
+    "answer":"If a student withdraws before classes begin, 90% of the tuition fee is refunded after deducting Rs. 5,000 as a processing charge. No tuition refund is given once classes have started, and the application fee is never refunded."
+  },
+  {
+    "category":"Fees",
+    "question":"Are there any other fees apart from tuition?",
+    "answer":"Yes. There is a one-time admission fee of Rs. 10,000, a refundable caution deposit of Rs. 15,000 (returned at course completion) and an examination fee of Rs. 2,500 per semester."
+  },
+  {
+    "category":"Fees",
+    "question":"What scholarships are available?",
+    "answer":"Merit scholarships are available for B.Tech students: a 50% tuition waiver for students with 95% or more in 12th standard or an entrance rank within the top 100, and a 25% tuition waiver for students with 90% to 95% in 12th standard. Fee concessions for SC, ST and BC students are provided as per government norms."
+  },
+  {
+    "category":"Fees",
+    "question":"Is there a sports scholarship?",
+    "answer":"Yes, students who have won a medal at national level in any sport receive a 25% tuition fee waiver."
+  },
+  {
+    "category":"Fees",
+    "question":"Is education loan assistance available?",
+    "answer":"Yes, the college has tie-ups with SBI, Canara Bank and HDFC Credila. The finance office helps students with loan documentation."
+  },
+  {
+    "category":"Hostel",
+    "question":"Does the college provide hostel facilities?",
+    "answer":"Yes, hostel facilities are available. The campus has separate hostels for boys and girls with a combined capacity of 1,500 students."
+  },
+  {
+    "category":"Hostel",
+    "question":"What is the hostel fee?",
+    "answer":"The hostel fee is Rs. 75,000 per year for a double-sharing room and Rs. 95,000 per year for a single room. Mess charges are included in the hostel fee."
+  },
+  {
+    "category":"Hostel",
+    "question":"What are the hostel timings?",
+    "answer":"The girls' hostel gate closes at 9:30 PM and the boys' hostel gate closes at 10:00 PM. Late entry is allowed only with prior permission from the warden."
+  },
+  {
+    "category":"Hostel",
+    "question":"Is food provided in the hostel?",
+    "answer":"Yes, the hostel mess serves breakfast, lunch, evening snacks and dinner. Both vegetarian and non-vegetarian meals are available."
+  },
+  {
+    "category":"Hostel",
+    "question":"Is Wi-Fi available in the hostels?",
+    "answer":"Yes, all hostel buildings have 24x7 Wi-Fi connectivity."
+  },
+  {
+    "category":"Hostel",
+    "question":"Are first-year students guaranteed hostel accommodation?",
+    "answer":"Yes, first-year students are guaranteed hostel accommodation if they apply through the admissions portal before 15 July."
+  },
+  {
+    "category":"Hostel",
+    "question":"Is a transport facility available?",
+    "answer":"Yes, college buses run on 25 routes. The transport fee is Rs. 25,000 per year."
+  },
+  {
+    "category":"Placements",
+    "question":"What is the placement support?",
+    "answer":"The Training and Placement Cell provides aptitude training, mock interviews, resume workshops and organises campus recruitment drives for final-year students."
+  },
+  {
+    "category":"Placements",
+    "question":"What is the average placement package?",
+    "answer":"The average package last year was 6.2 LPA and the highest package was 42 LPA."
+  },
+  {
+    "category":"Placements",
+    "question":"What is the placement percentage?",
+    "answer":"Last year, 88% of eligible B.Tech students and 92% of MBA students were placed through campus recruitment."
+  },
+  {
+    "category":"Placements",
+    "question":"Which companies visit for campus recruitment?",
+    "answer":"Recruiters include TCS, Infosys, Wipro, Cognizant, Accenture, Capgemini, Deloitte, Amazon and Zoho."
+  },
+  {
+    "category":"Placements",
+    "question":"Are internships provided?",
+    "answer":"Yes, a six-week internship is mandatory after the sixth semester. The placement cell also arranges six-month paid internships in the final semester with partner companies."
+  },
+  {
+    "category":"Placements",
+    "question":"Is there an alumni network?",
+    "answer":"Yes, the Alumni Association has over 12,000 members who offer mentoring, referrals and guest lectures."
+  },
+  {
+    "category":"Placements",
+    "question":"Does the college support student startups?",
+    "answer":"Yes, the Innovation and Entrepreneurship Cell offers incubation space, mentorship and seed funding of up to Rs. 5 lakh for student startups."
+  },
+  {
+    "category":"Placements",
+    "question":"What is the eligibility to sit for campus placements?",
+    "answer":"Students must have no active backlogs and a minimum of 60% aggregate marks to be eligible for campus placements."
+  },
+  {
+    "category":"Academics",
+    "question":"What is the duration of the courses?",
+    "answer":"B.Tech is a four-year program with eight semesters. MBA, MCA and M.Tech are two-year programs with four semesters."
+  },
+  {
+    "category":"Academics",
+    "question":"How many seats are available in each B.Tech branch?",
+    "answer":"B.Tech CSE has 180 seats, AI&DS has 120 seats, ECE has 120 seats, EEE has 60 seats, Mechanical has 60 seats and Civil has 60 seats."
+  },
+  {
+    "category":"Academics",
+    "question":"Is the college approved and accredited?",
+    "answer":"The college is approved by AICTE and affiliated to the State Technological University. It holds a NAAC A grade, and the CSE, ECE and Mechanical programs are NBA accredited."
+  },
+  {
+    "category":"Academics",
+    "question":"What is the attendance requirement?",
+    "answer":"A minimum of 75% attendance is required to appear for semester examinations. Attendance can be condoned down to 65% on medical grounds with a valid certificate."
+  },
+  {
+    "category":"Academics",
+    "question":"What is the grading system?",
+    "answer":"The college follows a 10-point CGPA grading system. Students must score at least 40% in each subject to pass."
+  },
+  {
+    "category":"Academics",
+    "question":"Are minors or electives offered?",
+    "answer":"Yes, from the fifth semester students can choose a minor in Data Science, Cyber Security or Finance."
+  },
+  {
+    "category":"Academics",
+    "question":"What is the academic calendar?",
+    "answer":"The odd semester begins in August and the even semester begins in January."
+  },
+  {
+    "category":"Facilities",
+    "question":"What facilities does the college offer?",
+    "answer":"The campus has a central library, modern laboratories, a sports complex, canteens, campus-wide Wi-Fi, a medical centre, an auditorium, hostels, a bank with ATM, and a transport service."
+  },
+  {
+    "category":"Facilities",
+    "question":"What are the library timings?",
+    "answer":"The library is open from 8:00 AM to 10:00 PM on weekdays and from 9:00 AM to 5:00 PM on Saturdays. It is closed on Sundays. It holds over 60,000 books and gives access to IEEE and Springer digital journals."
+  },
+  {
+    "category":"Facilities",
+    "question":"What sports facilities are available?",
+    "answer":"The campus has a cricket ground, football field, basketball and volleyball courts, an indoor stadium for badminton and table tennis, and a fully equipped gym."
+  },
+  {
+    "category":"Facilities",
+    "question":"Is there a medical facility on campus?",
+    "answer":"Yes, the on-campus health centre has a full-time doctor from 9:00 AM to 5:00 PM and an ambulance available 24x7 for emergencies."
+  },
+  {
+    "category":"Facilities",
+    "question":"Is there a cafeteria on campus?",
+    "answer":"Yes, the campus has two canteens and a food court, open from 8:00 AM to 8:00 PM."
+  },
+  {
+    "category":"Facilities",
+    "question":"Is Wi-Fi available on campus?",
+    "answer":"Yes, the entire campus is covered by Wi-Fi with a 1 Gbps internet connection."
+  },
+  {
+    "category":"Facilities",
+    "question":"What laboratories are available?",
+    "answer":"The college has laboratories for AI and Machine Learning, IoT, VLSI, Robotics, Network Security, CAD\/CAM, Electrical Machines and Civil Engineering Materials."
+  },
+  {
+    "category":"Facilities",
+    "question":"Are there student clubs?",
+    "answer":"Yes, there are more than 25 student clubs, including the coding club, robotics club, music club, photography club, cultural club and NSS unit."
+  },
+  {
+    "category":"Facilities",
+    "question":"Is there an auditorium?",
+    "answer":"Yes, the campus has a 1,000-seat auditorium and four seminar halls."
+  },
+  {
+    "category":"Facilities",
+    "question":"Is there a bank or ATM on campus?",
+    "answer":"Yes, a bank branch and an ATM are located near the administrative block."
+  },
+  {
+    "category":"Facilities",
+    "question":"How big is the campus?",
+    "answer":"The campus spans 60 acres on the outskirts of Greenfield."
+  },
+  {
+    "category":"Facilities",
+    "question":"What is the anti-ragging policy?",
+    "answer":"The college has a zero-tolerance policy on ragging. An Anti-Ragging Committee and a 24x7 helpline handle complaints."
+  },
+  {
+    "category":"Facilities",
+    "question":"How can I contact the admissions office?",
+    "answer":"You can email admissions@git.example.edu or call the toll-free number 1800-000-0000 between 9:00 AM and 5:00 PM on working days."
+  },
+  {
+    "category":"Facilities",
+    "question":"Is there a dress code?",
+    "answer":""
+  },
+  {
+    "category":"Admissions",
+    "question":"What courses are available?",
+    "answer":"Greenfield Institute of Technology offers B.Tech in Computer Science and Engineering (CSE), Artificial Intelligence and Data Science (AI&DS), Electronics and Communication (ECE), Electrical and Electronics (EEE), Mechanical and Civil Engineering; BBA; and postgraduate programs M.Tech (CSE and VLSI), MBA and MCA."
+  },
+  {
+    "category":"Hostel",
+    "question":"  Does the college provide   hostel facilities?  ",
+    "answer":"Yes, hostel facilities are available. The campus has separate hostels for boys and girls with a combined capacity of 1,500 students."
+  }
+]

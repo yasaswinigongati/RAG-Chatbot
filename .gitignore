@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# generated vector indexes (rebuilt automatically)
+index/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
